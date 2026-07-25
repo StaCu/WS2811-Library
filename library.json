@@ -1,0 +1,24 @@
+{
+    "name": "WS2811",
+    "description": "WS2811 Library",
+    "keywords": "WS2811",
+    "authors": [
+        {
+            "name": "David Volz",
+            "url": "https://github.com/stacu",
+            "maintainer": true
+        }
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/stacu/WS2811-Library.git"
+    },
+    "version": "1.0.0",
+    "license": "MIT",
+    "homepage": "https://github.com/stacu/WS2811-Library.git",
+    "frameworks": "arduino",
+    "platforms": "atmelavr",
+    "build": {
+        "libArchive": false
+    }
+}
